@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-e2e/
+.env
+.env.*
+!.env.example
+.firebase/
+.firebaserc
+firebase-debug.log*
+firestore-debug.log*
+playwright-report/
+test-results/
+*.tsbuildinfo
